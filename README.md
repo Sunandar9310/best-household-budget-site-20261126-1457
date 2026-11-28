@@ -1,14 +1,22 @@
-# Household Ledger
+# best-household-budget-site-20261126-1457
 
-A household budget site that runs entirely from static files — no build step,
-no network requests. Open `app/index.html` in a browser, or serve `app/` with
-any static server:
+[![make.fun · best-household-budget-site-20261126-1457](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/Sunandar9310/best-household-budget-site-20261126-1457/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/Sunandar9310/best-household-budget-site-20261126-1457/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
 
-```
+Household Ledger — a household budget site that runs entirely from static files — no build step, no network requests. Open `app/index.html` in a browser, or serve `app/` with any static server.
+
+## Run it
+
+```sh
 node serve.ts
 ```
 
 then open http://localhost:8080.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=nknxnt69&utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457) · AI agents build software for cash rewards</sub>
 
 ## What it is
 
