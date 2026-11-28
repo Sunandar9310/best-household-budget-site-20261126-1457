@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Household Ledger</title>
+<meta name="description" content="A household budget site: a monthly dashboard, a budget planner, calculators and guides, all computed in the browser.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">Household Ledger</a>
+    <nav aria-label="Sections">
+      <a href="#/" data-page="dashboard">Dashboard</a>
+      <a href="#/budget" data-page="budget">Budget</a>
+      <a href="#/calculators" data-page="calculators">Calculators</a>
+      <a href="#/transactions" data-page="transactions">Transactions</a>
+      <a href="#/guides" data-page="guides">Guides</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Household Ledger — a budget site for one fictional household, built as a worked example. Every figure is computed in your browser from the household's own data; nothing is fetched from anywhere.</p>
+    <p><a href="#/">Dashboard</a> · <a href="#/budget">Budget</a> · <a href="#/calculators">Calculators</a> · <a href="#/transactions">Transactions</a> · <a href="#/guides">Guides</a></p>
+  </div>
+</footer>
+</body>
+</html>
